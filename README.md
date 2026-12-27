@@ -5,7 +5,7 @@ Un joc de strategie 3D în timp real pentru 2–8 comandanți, în română. Con
 **Versiunea 1.0.0 · Unreal Engine 5.9 · Multiplayer LAN**  
 Poți alege Aurelia, Bastion sau Vesper. Câștigi prin eliminare sau prin controlul releelor. Poți încerca o partidă și pe un singur calculator cu adversari AI.
 
-## [Descarcă instalatorul pentru Windows x64 · 125,5 KiB](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.0.0/CENIT-Setup.exe)
+## [Descarcă instalatorul pentru Windows x64 · 126 KiB](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.0.0/CENIT-Setup.exe)
 
 Deschide **CENIT-Setup.exe**, alege dosarul și apasă **Descarcă și instalează**. Instalatorul descarcă aproximativ 412 MiB de pe GitHub și verifică arhiva și fișierele extrase. Poți întrerupe transferul și îl poți relua în același dosar. După instalare, partidele în rețeaua locală funcționează fără internet.
 
