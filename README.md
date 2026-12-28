@@ -2,22 +2,28 @@
 
 Un joc de strategie 3D în timp real pentru 2–8 comandanți, în română. Construiește o bază industrială, apără colectoarele de cristale și condu infanteria, blindatele și aviația pe șase hărți de deșert. Pe nisip, vibrațiile atrag un colos subteran.
 
-**Versiunea 1.1.0 · Unreal Engine 5.9 · Multiplayer LAN**  
+**Versiunea 1.2.0 · Unreal Engine 5.9 · Multiplayer LAN**
+
 Poți alege Aurelia, Bastion sau Vesper. Câștigi prin eliminare sau prin controlul releelor. Poți încerca o partidă și pe un singur calculator cu adversari AI.
 
-## [Descarcă instalatorul pentru Windows x64 · 138 KiB](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.1.0/CENIT-Setup.exe)
+## [Descarcă instalatorul pentru Windows x64 · 138 KiB](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.2.0/CENIT-Setup.exe)
 
-Deschide **CENIT-Setup.exe**, alege dosarul și apasă **Descarcă și instalează**. Instalatorul descarcă aproximativ 420 MiB de pe GitHub și verifică arhiva și fișierele extrase. Poți întrerupe transferul și îl poți relua în același dosar. După instalare, partidele în rețeaua locală funcționează fără internet.
+Deschide **CENIT-Setup.exe**, alege dosarul și apasă **Descarcă și instalează**. Instalatorul descarcă aproximativ 461 MiB de pe GitHub și verifică arhiva și fișierele extrase. Poți întrerupe transferul și îl poți relua în același dosar. După instalare, partidele în rețeaua locală funcționează fără internet.
 
-Păstrează cel puțin 1,2 GiB liberi pentru instalare. Jocul folosește DirectX 12 și Shader Model 6. Instalatorul folosește .NET Framework 4.8. Executabilele jocului și instalatorului sunt nesemnate digital.
+Păstrează cel puțin 1,3 GiB liberi pentru instalare. Jocul folosește DirectX 12 și Shader Model 6. Instalatorul folosește .NET Framework 4.8. Executabilele jocului și instalatorului sunt nesemnate digital.
 
-## Ce s-a schimbat în 1.1.0
+## Ce s-a schimbat în 1.2.0
 
-Nisipul are relief și urme de vânt. Infanteria, vehiculele și colosul au modele noi. Pe comandament vezi emblema facțiunii. Când nu ai o selecție, poți apăsa alerta din panoul de jos ca să vezi locul atacului.
+- **Cristale** · Fiecare bază are un filon de 24.500 de cristale. Se refac până la 2.450 pe minut pe filon. „Zăcăminte bogate” dublează ambele cantități. „Refacere cristale” e activată implicit. Gazda o poate opri în camera LAN. Ține cursorul peste cristale pentru a vedea rezerva și timpul rămas. Colectoarele care așteaptă resurse pornesc singure la loc. Vezi filmul din Ghid.html.
+- **Logistică** · Albatros transportă automat colectoarele pe drumurile lungi. La Terminal, prețurile și stocul se schimbă în fiecare minut.
+- **Protecția bazei** · Pune beton sub clădiri și folosește un rezonator pentru a atrage colosul departe de colectoare. Zidurile opresc acum focul direct.
+- **Comenzi** · Y schimbă formația, U ordonă retragerea, K țintește terenul, iar O pornește șarja cu un Mastodont sau Titan.
+- **Alianțe** · Deschide F3 în timpul meciului. Toți comandanții umani activi din cele două tabere trebuie să accepte unirea.
+- **Facțiuni** · Radarul deblochează Arc solar, Redută sau Jet de vale la nivelul II. AI poate folosi tehnologia avansată. Unitățile așteaptă o ieșire liberă dacă fabrica este înconjurată.
 
-**Actualizare de la 1.0.x**
+**Actualizare de la 1.0.x sau 1.1.0**
 
-Descarcă din nou instalatorul de pe această pagină. Fiecare instalator descarcă versiunea lui. Alege dosarul părinte, iar instalatorul va adăuga subdosarul `CENIT-1.1.0`. Poți păstra jocul vechi. Pornește versiunea nouă și verifică numărul **v1.1.0** lângă „REȚEA LOCALĂ” în meniu.
+Descarcă din nou instalatorul de pe această pagină. Fiecare instalator descarcă versiunea lui. Alege dosarul părinte, iar instalatorul va adăuga subdosarul `CENIT-1.2.0`. Poți păstra jocul vechi. Actualizează toate calculatoarele din meci. Protocolul LAN s-a schimbat. Verifică numărul **v1.2.0** lângă „REȚEA LOCALĂ” în meniu.
 
 ## Prima partidă
 
@@ -30,4 +36,4 @@ Descarcă din nou instalatorul de pe această pagină. Fiecare instalator descar
 
 ## Instalare fără internet pe al doilea PC
 
-Descarcă [arhiva completă pentru Windows](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.1.0/CENIT-1.1.0-LAN-Win64.zip), copiaz-o pe celălalt calculator, extrage tot dosarul și deschide **Cenit.exe**. Poți verifica ambele descărcări folosind [sumele SHA-256](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.1.0/SHA256SUMS.txt). Fișierele generate automat de GitHub sub numele „Source code” conțin pagina proiectului.
+Descarcă [arhiva completă pentru Windows](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.2.0/CENIT-1.2.0-LAN-Win64.zip), copiaz-o pe celălalt calculator, extrage tot dosarul și deschide **Cenit.exe**. Poți verifica ambele descărcări folosind [sumele SHA-256](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.2.0/SHA256SUMS.txt). Fișierele generate automat de GitHub sub numele „Source code” conțin pagina proiectului.
