@@ -2,27 +2,29 @@
 
 Un joc de strategie 3D în timp real pentru 2–8 comandanți, în română. Construiește o bază industrială, apără colectoarele de cristale și condu infanteria, blindatele și aviația pe șase hărți de deșert. Pe nisip, vibrațiile atrag un colos subteran.
 
-**Versiunea 1.3.0 · Unreal Engine 5.9 · Multiplayer LAN**
+**Versiunea 1.4.0 · Unreal Engine 5.9 · Multiplayer LAN**
 
 Poți alege Aurelia, Bastion sau Vesper. Câștigi prin eliminare sau prin controlul releelor. Poți încerca o partidă și pe un singur calculator cu adversari AI.
 
-## [Descarcă instalatorul pentru Windows x64 · 138 KiB](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.3.0/CENIT-Setup.exe)
+## [Descarcă instalatorul pentru Windows x64 · 138 KiB](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.4.0/CENIT-Setup.exe)
 
-Deschide **CENIT-Setup.exe**, alege dosarul și apasă **Descarcă și instalează**. Instalatorul descarcă aproximativ 549 MiB de pe GitHub și verifică arhiva și fișierele extrase. Poți întrerupe transferul și îl poți relua în același dosar. După instalare, partidele în rețeaua locală funcționează fără internet.
+Deschide **CENIT-Setup.exe**, alege dosarul și apasă **Descarcă și instalează**. Instalatorul descarcă aproximativ 621 MiB de pe GitHub și verifică arhiva și fișierele extrase. Poți întrerupe transferul și îl poți relua în același dosar. După instalare, partidele în rețeaua locală funcționează fără internet.
 
-Păstrează cel puțin 1,5 GiB liberi pentru instalare. Jocul folosește DirectX 12 și Shader Model 6. Instalatorul folosește .NET Framework 4.8. Executabilele jocului și instalatorului sunt nesemnate digital.
+Păstrează cel puțin 1,6 GiB liberi pentru instalare. Jocul folosește DirectX 12 și Shader Model 6. Instalatorul folosește .NET Framework 4.8. Executabilele jocului și instalatorului sunt nesemnate digital.
 
-## Ce s-a schimbat în 1.3.0
+## Furtunile deșertului · 1.4.0
 
-- La Cazarmă poți antrena **Năluca** și **Sabotorul**. M deplasează cercetașul în liniște. Trimite Sabotorul cu clic dreapta pe o clădire inamică. Proprietarul are 8 secunde să o salveze cu R și 320 de credite sau cu un inginer.
-- Selectează un vehicul de elită și apasă **N**. Cu Prisma alegi direcția razei care străpunge țintele. Cu Titanul confirmi autodistrugerea prin clic pe el și ai 4 secunde să anulezi cu **X**. Cu Manta poți prelua un vehicul de luptă terestru timp de 12 secunde. Proprietarul îl poate recupera prin scanare.
-- **Gheizerele** eliberează 5.600 de cristale sau 11.200 în modul bogat. Apasă **K**, trage în centrul gheizerului și ieși din cerc în 2,5 secunde. Cu refacerea activă, poți declanșa o nouă erupție după ce golești zona și trec două minute de la ultima erupție.
-- **Terminalul** grupează comenzile timp de 4 secunde. Cu **N** trimiți nava mai devreme. Zborul durează 8 secunde. În **F3** poți opri focul asupra unui singur adversar. El poate încă trage.
-- Deschide `Ghid.html` pentru filmul de 72 de secunde cu opt exemple. În joc, vezi F1 → Operațiuni și cele 40 de fișe din F2.
+Din **Camera de joc → Reguli**, gazda poate alege **Clasic**, toate cele șapte opțiuni sau o combinație personalizată. Verificați setările și confirmați din nou după modificări.
+
+- Furtunile bruiază radarele locale, încetinesc zborul și scad vizibilitatea. Urmărește banda de pe minimapă. Noaptea, menține proiectoarele și radarele alimentate.
+- Cu un **inginer**, clic dreapta pe epavă recuperează piese. Cu **N și clic stânga** refaci vehiculul. Trimite un inginer la un avanpost abandonat ca să îl preiei.
+- Atacă stâncile fisurate pentru a deschide drumuri. Trupele avansează în grad la 2, 5 și 9 eliminări.
+- Cu reconectarea activă, ține jocul deschis dacă pierzi legătura. AI-ul apără baza, iar clientul încearcă să revină automat timp de 90 de secunde. Ieșirea voluntară e definitivă. Partida depinde de gazdă.
+- Deschide **Ghid.html** pentru filmul cu opt capitole sau apasă **F1 → Furtuni** în meci.
 
 **Actualizare de la o versiune anterioară**
 
-Descarcă noul instalator pe fiecare PC. Cel vechi rămâne legat de propria versiune. Alege dosarul părinte și păstrează vechiul joc separat. Verifică **v1.3.0** lângă „REȚEA LOCALĂ” pe toate calculatoarele. Protocolul LAN este acum 1030.
+Descarcă instalatorul nou pe fiecare PC. Cel vechi rămâne legat de propria versiune. Alege dosarul părinte și păstrează vechiul joc separat. Verifică **v1.4.0** lângă „REȚEA LOCALĂ” pe toate calculatoarele. Protocolul LAN este 1040.
 
 ## Prima partidă
 
@@ -35,4 +37,4 @@ Descarcă noul instalator pe fiecare PC. Cel vechi rămâne legat de propria ver
 
 ## Instalare fără internet pe al doilea PC
 
-Descarcă [arhiva completă pentru Windows](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.3.0/CENIT-1.3.0-LAN-Win64.zip), copiaz-o pe celălalt calculator, extrage tot dosarul și deschide **Cenit.exe**. Poți verifica ambele descărcări folosind [sumele SHA-256](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.3.0/SHA256SUMS.txt). Fișierele generate automat de GitHub sub numele „Source code” conțin pagina proiectului.
+Descarcă [arhiva completă pentru Windows](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.4.0/CENIT-1.4.0-LAN-Win64.zip), copiaz-o pe celălalt calculator, extrage tot dosarul și deschide **Cenit.exe**. Poți verifica ambele descărcări folosind [sumele SHA-256](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.4.0/SHA256SUMS.txt). Fișierele generate automat de GitHub sub numele „Source code” conțin pagina proiectului.
