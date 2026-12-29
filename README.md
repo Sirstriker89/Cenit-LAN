@@ -1,40 +1,34 @@
-# CENIT · Frontul salin
+# Sands of Dominion
 
-Un joc de strategie 3D în timp real pentru 2–8 comandanți, în română. Construiește o bază industrială, apără colectoarele de cristale și condu infanteria, blindatele și aviația pe șase hărți de deșert. Pe nisip, vibrațiile atrag un colos subteran.
+Real-time strategy for **2–8 commanders on a local network**. Lead Aurelia, Bastion or Vesper across six desert maps. Protect your harvesters, manage power and watch for movement under the sand. Win by elimination or relay control.
 
-**Versiunea 1.4.0 · Unreal Engine 5.9 · Multiplayer LAN**
+**Version 1.5.0 · Windows x64 · Unreal Engine 5.9 · English / Română**
 
-Poți alege Aurelia, Bastion sau Vesper. Câștigi prin eliminare sau prin controlul releelor. Poți încerca o partidă și pe un singur calculator cu adversari AI.
+[Download the Windows x64 installer · 168 KiB](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.5.0/SandsOfDominion-Setup.exe) · [Portable ZIP · 638 MiB](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.5.0/Sands-of-Dominion-1.5.0-LAN-Win64.zip) · [SHA-256 checksums](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.5.0/SHA256SUMS.txt)
 
-## [Descarcă instalatorul pentru Windows x64 · 138 KiB](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.4.0/CENIT-Setup.exe)
+## Install or update
 
-Deschide **CENIT-Setup.exe**, alege dosarul și apasă **Descarcă și instalează**. Instalatorul descarcă aproximativ 621 MiB de pe GitHub și verifică arhiva și fișierele extrase. Poți întrerupe transferul și îl poți relua în același dosar. După instalare, partidele în rețeaua locală funcționează fără internet.
+1. Open **SandsOfDominion-Setup.exe**, choose a writable games folder and select **Download and install**. Allow **1.6 GiB** of free space. You can pause and resume in the same folder.
+2. Upgrading from CENIT? Use this new installer on each PC. The earlier installer is tied to its own release. Your old game stays in its own folder. The download address still uses Cenit-LAN. The older latest-download link now serves the same new installer under its previous filename.
+3. For an offline transfer, download the ZIP once. Extract the complete folder on each PC and launch **SandsOfDominion.exe**. Keep the **Cenit** and **Engine** directories alongside it.
+4. Check **v1.5.0** on the main menu. The launcher stores preferences in **Sands of Dominion - Profiles** beside the versioned folder. Use the same parent folder for future updates.
 
-Păstrează cel puțin 1,6 GiB liberi pentru instalare. Jocul folosește DirectX 12 și Shader Model 6. Instalatorul folosește .NET Framework 4.8. Executabilele jocului și instalatorului sunt nesemnate digital.
+## New in 1.5.0
 
-## Furtunile deșertului · 1.4.0
+- The new title, a rebuilt menu and revised command panels. English is the default. Choose **Settings → Language / Limbă → Română** to switch immediately. The game remembers your choice.
+- New protective gear, vehicle armour, refinery equipment, awnings and windbreaks. Stronger faction colours help identify units in shadow.
+- A bilingual offline guide. Open **Ghid.html** for the crystal cycle, eight operations and eight chapters on desert storms. Both languages have captions.
 
-Din **Camera de joc → Reguli**, gazda poate alege **Clasic**, toate cele șapte opțiuni sau o combinație personalizată. Verificați setările și confirmați din nou după modificări.
+## First match
 
-- Furtunile bruiază radarele locale, încetinesc zborul și scad vizibilitatea. Urmărește banda de pe minimapă. Noaptea, menține proiectoarele și radarele alimentate.
-- Cu un **inginer**, clic dreapta pe epavă recuperează piese. Cu **N și clic stânga** refaci vehiculul. Trimite un inginer la un avanpost abandonat ca să îl preiei.
-- Atacă stâncile fisurate pentru a deschide drumuri. Trupele avansează în grad la 2, 5 și 9 eliminări.
-- Cu reconectarea activă, ține jocul deschis dacă pierzi legătura. AI-ul apără baza, iar clientul încearcă să revină automat timp de 90 de secunde. Ieșirea voluntară e definitivă. Partida depinde de gazdă.
-- Deschide **Ghid.html** pentru filmul cu opt capitole sau apasă **F1 → Furtuni** în meci.
+Choose **Host LAN game → Open lobby**. Other players select **Join a game** or use **Connect by IP** with the host’s LAN IPv4 address. Use distinct names. Pick the same team letter for allies. To practise alone, click an open seat to add an AI opponent. Once everyone is ready, select **Start match**.
 
-**Actualizare de la o versiune anterioară**
+LAN protocol 1040. Use a trusted local network. Discovery uses UDP 39241 and the match uses TCP 39240. Internet access is unnecessary after installation.
 
-Descarcă instalatorul nou pe fiecare PC. Cel vechi rămâne legat de propria versiune. Alege dosarul părinte și păstrează vechiul joc separat. Verifică **v1.4.0** lângă „REȚEA LOCALĂ” pe toate calculatoarele. Protocolul LAN este 1040.
+Requires DirectX 12 and Shader Model 6. The installer uses .NET Framework 4.8. The game and installer are unsigned. The Microsoft Visual C++ x64 runtime is included under **Suport** if needed.
 
-## Prima partidă
+## Română
 
-1. Instalați aceeași versiune pe toate calculatoarele din rețeaua locală. Alegeți nume de comandant diferite.
-2. Gazda alege **Creează cameră LAN** și **Deschide camera**. Poate adăuga adversari AI apăsând pe locurile libere.
-3. Ceilalți aleg **Intră într-o cameră**. Dacă lista rămâne goală, folosiți adresa IPv4 afișată de gazdă. Meciul folosește TCP 39240 și căutarea automată folosește UDP 39241.
-4. Alegeți facțiunile și echipele. Participanții apasă **Sunt pregătit**, apoi gazda apasă **Începe partida**.
+Deschide **SandsOfDominion-Setup.exe** și apasă **Română**. Alege dosarul părinte și apasă **Descarcă și instalează**. Ai nevoie de **1,6 GiB** liberi. Instalatorul descarcă aproximativ **638 MiB** și verifică arhiva. Poți instala alături de CENIT.
 
-În joc, **F1** deschide ghidul și **F2** deschide arsenalul. Găsești și un ghid ilustrat în `Ghid.html`, lângă `Cenit.exe`.
-
-## Instalare fără internet pe al doilea PC
-
-Descarcă [arhiva completă pentru Windows](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.4.0/CENIT-1.4.0-LAN-Win64.zip), copiaz-o pe celălalt calculator, extrage tot dosarul și deschide **Cenit.exe**. Poți verifica ambele descărcări folosind [sumele SHA-256](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.4.0/SHA256SUMS.txt). Fișierele generate automat de GitHub sub numele „Source code” conțin pagina proiectului.
+La prima pornire deschide **Settings** și alege **Language / Limbă → Română**. Fiecare jucător poate folosi limba preferată. Pentru ajutor, deschide **CITESTE.txt** sau **Ghid.html** și apasă **Română**. În joc, **F1** deschide ghidul și **F2** deschide arsenalul.
