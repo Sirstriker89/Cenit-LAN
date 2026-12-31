@@ -1,34 +1,30 @@
 # Sands of Dominion
 
-Real-time strategy for **2–8 commanders on a local network**. Lead Aurelia, Bastion or Vesper across six desert maps. Protect your harvesters, manage power and watch for movement under the sand. Win by elimination or relay control.
+Lead Aurelia, Bastion or Vesper across six desert maps. Keep harvesters moving, defend your power grid and watch the sand for signs of a worm. Play with **2–8 commanders online or on LAN**, or practise against AI.
 
-**Version 1.5.0 · Windows x64 · Unreal Engine 5.9 · English / Română**
+**Sands of Dominion 1.8.0 · Windows x64 · Unreal Engine 5.9 · English / Română**
 
-[Download the Windows x64 installer · 168 KiB](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.5.0/SandsOfDominion-Setup.exe) · [Portable ZIP · 638 MiB](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.5.0/Sands-of-Dominion-1.5.0-LAN-Win64.zip) · [SHA-256 checksums](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.5.0/SHA256SUMS.txt)
+[Windows installer · 194 KiB](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.8.0/SandsOfDominion-Setup.exe) · [Manual ZIP · 603 MiB](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.8.0/Sands-of-Dominion-1.8.0-Win64.zip) · [Checksums](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.8.0/SHA256SUMS.txt) · [Public rooms](https://sands-of-dominion-halls.marcu-andrei89.chatgpt.site/)
 
-## Install or update
+## Install once
 
-1. Open **SandsOfDominion-Setup.exe**, choose a writable games folder and select **Download and install**. Allow **1.6 GiB** of free space. You can pause and resume in the same folder.
-2. Upgrading from CENIT? Use this new installer on each PC. The earlier installer is tied to its own release. Your old game stays in its own folder. The download address still uses Cenit-LAN. The older latest-download link now serves the same new installer under its previous filename.
-3. For an offline transfer, download the ZIP once. Extract the complete folder on each PC and launch **SandsOfDominion.exe**. Keep the **Cenit** and **Engine** directories alongside it.
-4. Check **v1.5.0** on the main menu. The launcher stores preferences in **Sands of Dominion - Profiles** beside the versioned folder. Use the same parent folder for future updates.
+1. Run **SandsOfDominion-Setup.exe**. Select a writable games folder with at least **1.6 GiB free**. If you have an older release, select its parent folder to keep your profile. The installer downloads and checks the game. A paused download can resume in the same folder.
+2. Start from the **new shortcut** or **SandsOfDominion.exe in the parent folder**. It checks for updates before playing. You can select **Play installed** to defer a download or play offline. A successful update keeps the preceding managed copy available for recovery.
+3. For manual installation, extract the complete ZIP and run the launcher inside its version folder. That launcher and shortcuts from older versions start their own copy without checking for updates.
 
-## New in 1.5.0
+The installer verifies the signed release manifest and SHA-256 checksums. The Windows executables have no Authenticode signature. Use Windows x64 with DirectX 12 and Shader Model 6. Setup needs .NET Framework 4.8. A Microsoft Visual C++ x64 installer is included in **Suport**.
 
-- The new title, a rebuilt menu and revised command panels. English is the default. Choose **Settings → Language / Limbă → Română** to switch immediately. The game remembers your choice.
-- New protective gear, vehicle armour, refinery equipment, awnings and windbreaks. Stronger faction colours help identify units in shadow.
-- A bilingual offline guide. Open **Ghid.html** for the crystal cycle, eight operations and eight chapters on desert storms. Both languages have captions.
+## Start a match
 
-## First match
+- **Online rooms → Host a game** lets you choose **Public** or **Invite only**. Public rooms show your nickname, room ID, map and available seats in both the game and web directory. The list hides full rooms, private invitations and matches in progress.
+- Click a room in the game or paste its 12-character ID with **Ctrl + V**. Enter the separate access code if required. Use a game-only code. Hosts can choose teams, rules and AI. Guests select **Ready**.
+- Online play uses an HTTPS relay for game traffic and chat. The host must stay in the match. No port forwarding is required. Test coverage includes eight processes on one PC through the public relay. Performance between separate networks can vary. If an order reaches the host after the market price has changed, check the new offer and place the order again.
+- **Host LAN game** and **Join LAN game** work offline. Select a local room or connect to its host by IPv4. Use the same game version on all PCs. LAN uses TCP 39240 and UDP 39241.
 
-Choose **Host LAN game → Open lobby**. Other players select **Join a game** or use **Connect by IP** with the host’s LAN IPv4 address. Use distinct names. Pick the same team letter for allies. To practise alone, click an open seat to add an AI opponent. Once everyone is ready, select **Start match**.
+This build includes distinct faction infantry and structures, TSR, ray tracing and path tracing on compatible hardware. DLSS 5 is experimental and excluded from this release. Open **Ghid.html** for the illustrated guide and videos.
 
-LAN protocol 1040. Use a trusted local network. Discovery uses UDP 39241 and the match uses TCP 39240. Internet access is unnecessary after installation.
+## În română
 
-Requires DirectX 12 and Shader Model 6. The installer uses .NET Framework 4.8. The game and installer are unsigned. The Microsoft Visual C++ x64 runtime is included under **Suport** if needed.
+Rulează instalatorul nou o singură dată pe fiecare PC. Alege același dosar părinte ca la ediția veche. Pornește din noua scurtătură pentru actualizări automate. Din **Settings → Language / Limbă → Română** poți schimba limba.
 
-## Română
-
-Deschide **SandsOfDominion-Setup.exe** și apasă **Română**. Alege dosarul părinte și apasă **Descarcă și instalează**. Ai nevoie de **1,6 GiB** liberi. Instalatorul descarcă aproximativ **638 MiB** și verifică arhiva. Poți instala alături de CENIT.
-
-La prima pornire deschide **Settings** și alege **Language / Limbă → Română**. Fiecare jucător poate folosi limba preferată. Pentru ajutor, deschide **CITESTE.txt** sau **Ghid.html** și apasă **Română**. În joc, **F1** deschide ghidul și **F2** deschide arsenalul.
+În **Camere online**, alege o cameră din listă sau creează una publică ori pe invitație. Prietenii pot lipi ID-ul camerei și introduce separat codul de acces. Pentru LAN ai în continuare opțiunile din meniul principal.
