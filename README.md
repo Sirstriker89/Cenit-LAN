@@ -1,41 +1,33 @@
 # Sands of Dominion
 
-Lead Aurelia, Bastion or Vesper across six desert maps. Keep your harvesters moving, defend your power grid and watch the sand for signs of the Colossus.
+**1.9.1 · Windows x64 · 2–8 commanders online or on LAN · English / Română**
 
-**1.9.0 · Windows x64 · Unreal Engine 5.9 · 2–8 commanders online or on LAN · English / Română**
+[Windows installer](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.9.1/SandsOfDominion-Setup.exe) · [Manual ZIP](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.9.1/Sands-of-Dominion-1.9.1-Win64.zip) · [Checksums](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.9.1/SHA256SUMS.txt) · [Public rooms](https://sands-of-dominion-halls.marcu-andrei89.chatgpt.site/)
 
-[Windows installer](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.9.0/SandsOfDominion-Setup.exe) · [Manual ZIP](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.9.0/Sands-of-Dominion-1.9.0-Win64.zip) · [Checksums](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.9.0/SHA256SUMS.txt) · [Public rooms](https://sands-of-dominion-halls.marcu-andrei89.chatgpt.site/)
+## Play with friends
 
-## What changed
+1. **Check the main menu for v1.9.1 on every PC.** If you installed 1.8.0 or 1.9.0 with Setup, close the game and use your existing shortcut to update. For a first install, run **SandsOfDominion-Setup.exe** once and choose a writable games folder with 2 GiB free.
+2. Open **Online rooms → Host a game**. Select **Invite only**, enter an access code and create the room. Send your friends the 12-character ID and the code privately.
+3. Guests open **Online rooms**, paste the invitation ID with **Ctrl + V**, enter the access code and join. Pick your factions and teams. Guests select **Ready** and the host starts the match.
+4. To play on the same local network, select **Host LAN game** or **Join LAN game**. LAN uses TCP 39240 and UDP 39241. Online play uses an HTTPS relay.
 
-- **Compare the three armies.** Press F2 and select Units, or open Ghid.html, section 07. Each army fields 15 common roles with distinct models and one exclusive unit. The resonator and Pelican freighter have new designs too.
-- **Listen to your crew.** Each faction has three voices. The 306 English and Romanian lines include orders, warnings and allied signals. Adjust **Settings → Voices and alerts** separately. The recordings play offline.
-- **Plan your refinery lanes.** One harvester works each crystal tile. Loaded vehicles queue in arrival order, reverse in, unload and clear the ramp. Select a refinery to check the queue. Press J to return automatically or right-click a specific refinery. Two refineries can unload in parallel.
+A public lobby shows the host nickname, ID, map and available seats in the game and on the web. Invite-only rooms stay off that list.
 
-## Install once
+## New in 1.9.1
 
-Everyone needs 1.9.0 for multiplayer. If you installed 1.8.0 with Setup, use your existing shortcut to check for updates.
+- **Rotate before building.** R rotates 90°. Shift + R turns back. Ctrl + mouse wheel also works. A refinery needs a clear ramp. Outside placement, R still repairs.
+- **Hand over a running match.** Before you leave, press Esc → Transfer hosting → Invite. Wait for the other player to accept and for the new host to be confirmed. Both players keep their armies. Closing the host before transfer ends the match.
+- **Recover a connection.** With reconnect enabled, keep the game open for up to 90 seconds. AI defends your base without ordering new purchases while you reconnect.
+- **Face three different AI plans.** Aurelia targets power, Bastion protects artillery and Vesper flanks. Aurelia now earns one credit per second per ten spare power, capped at ten.
 
-1. For a first installation run **SandsOfDominion-Setup.exe**. Choose a writable games folder with 2 GiB free. For an older installation select the same parent folder to keep your profile.
-2. Launch from the new shortcut or **SandsOfDominion.exe in the parent folder**. Play installed lets you defer an update or play offline. The previous managed copy is kept for recovery.
-3. For manual installation, extract the complete ZIP. The launcher inside the version directory runs that copy without checking for updates.
+## Instalare și joc în română
 
-Setup checks a signed manifest and SHA-256 hashes. The Windows executables have no Authenticode signature. Use Windows x64 with DirectX 12, Shader Model 6 and .NET Framework 4.8. The Visual C++ x64 installer is in Suport.
+Pornește jocul din scurtătura instalatorului. Toți jucătorii trebuie să vadă **v1.9.1**. Limba se schimbă din **Settings → Language / Limbă → Română**. Pentru o partidă privată, gazda alege **Camere online → Pe invitație** și trimite prietenilor ID-ul și codul de acces. Vezi și ghidul ilustrat **Ghid.html**.
 
-## Start a match
+Apasă **R** la amplasare pentru a roti clădirea. Dacă găzduiești partida și vrei să pleci, apasă **Esc → Predă găzduirea → Invită**. Așteaptă confirmarea schimbării înainte să ieși.
 
-Open **Online rooms** to select a public room or paste an invitation ID with Ctrl + V. Hosts can choose Public or Invite only and add a separate access code. Public rooms list your nickname, room ID, map and available seats in the game and on the web.
+## Installation details
 
-Online matches use an HTTPS relay. The host must stay connected. Eight clients have been tested through the public relay on one PC. Performance between different networks can vary.
+Start **SandsOfDominion.exe** in the parent folder to keep automatic updates. A manual ZIP runs the extracted version directly. Setup checks a signed manifest and SHA-256 hashes. The Windows executables have no Authenticode signature.
 
-For offline LAN, use **Host LAN game** or **Join LAN game**. Select a room or enter the host's IPv4 address. LAN uses TCP 39240 and UDP 39241.
-
-Ray tracing and path tracing require compatible hardware. DLSS 5 remains experimental and is excluded from this release.
-
-## În română
-
-Dacă ai instalat 1.8.0 prin Setup, pornește din scurtătura existentă. Pentru o instalare nouă, rulează instalatorul o dată. Alege **Settings → Language / Limbă → Română**. Toți jucătorii trebuie să folosească 1.9.0.
-
-Pentru replicile unităților și avertizări, reglează **Setări → Voci și alerte**. Limba vocilor urmează meniurile. În **F2 → Unități** poți compara același rol între facțiuni. Selectează rafinăria ca să vezi coada. Colectoarele intră pe rând. Tasta **J** le trimite înapoi automat, iar cu clic dreapta alegi tu rafinăria. Vezi descărcarea în **Ghid.html**.
-
-În **Camere online**, alege din listă sau creează o cameră publică ori pe invitație. Prietenii pot lipi ID-ul camerei și introduce separat codul de acces. Pentru LAN folosește opțiunile din meniul principal.
+Requires Windows x64, DirectX 12, Shader Model 6 and .NET Framework 4.8. The Visual C++ x64 installer is in Suport. Online QA used up to eight game instances through the live relay on a single PC. Results across different networks can vary.
