@@ -1,14 +1,16 @@
 # Sands of Dominion
 
-**1.9.3 · Windows x64 · 2–8 players · Online and LAN · English / Română**
+**1.9.4 · Windows x64 · 2–8 players · Online and LAN · English / Română**
 
-[Windows installer](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.9.3/SandsOfDominion-Setup.exe) · [Manual ZIP](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.9.3/Sands-of-Dominion-1.9.3-Win64.zip) · [Checksums](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.9.3/SHA256SUMS.txt) · [Public rooms](https://sands-of-dominion-halls.marcu-andrei89.chatgpt.site/)
+[Windows installer](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.9.4/SandsOfDominion-Setup.exe) · [Manual ZIP](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.9.4/Sands-of-Dominion-1.9.4-Win64.zip) · [Checksums](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.9.4/SHA256SUMS.txt) · [Public rooms](https://sands-of-dominion-halls.marcu-andrei89.chatgpt.site/)
+
+**New in 1.9.4** — All 15 infantry variants have a new run cycle adapted from [Ajian Motion](https://github.com/Ajian-Motion/ajian-motion). Boots follow the ground and hands stay on the weapon as troops stop and fire. The match rules are unchanged from 1.9.2 and 1.9.3.
 
 ## Install or update
 
 On a new PC, run **SandsOfDominion-Setup.exe** and choose a writable games folder. Keep at least 2 GiB free during installation. If Windows needs Microsoft Visual C++ x64, choose **Install Visual C++** in Setup and follow the Microsoft prompt. The game requires DirectX 12 and Shader Model 6. Keep your GPU driver current.
 
-Already installed with Setup? Close the game and start it again from the usual shortcut. To use the new model importer, run this installer once and choose the existing installation folder. For a manual installation, extract the complete ZIP into a new folder. The updater checks a signed manifest. The game and Setup executables are unsigned.
+Already installed with Setup? Close the game and start it again from the usual shortcut. To use the optional model importer, run this installer once and choose the existing installation folder. For a manual installation, extract the complete ZIP into a new folder. The updater checks a signed manifest. The game and Setup executables are unsigned.
 
 ## Graphics on each PC
 
@@ -24,7 +26,7 @@ Already installed with Setup? Close the game and start it again from the usual s
 
 ## Română
 
-Închide jocul și pornește-l din scurtătura existentă pentru actualizare. Pe un PC nou, folosește butonul **Windows installer** de mai sus. Alege **Settings → Language / Limbă → Română**. În **Setări → Rezoluția ecranului**, confirmă cu Enter sau revino cu Esc.
+Infanteria tuturor celor trei facțiuni are animații noi de alergare, oprire și tragere. Închide jocul și pornește-l din scurtătura existentă pentru actualizare. Pe un PC nou, folosește butonul **Windows installer** de mai sus. Alege **Settings → Language / Limbă → Română**. În **Setări → Rezoluția ecranului**, confirmă cu Enter sau revino cu Esc.
 
 Pe Radeon alege **AMD FSR** în **Grafică avansată**. Pe RTX poți folosi **DLSS SR** direct. Pentru proba comunitară DLSS 5, importă un model personal compatibil din **Grafică** la finalul instalării și apasă **F9** în joc. Modelul nu este inclus. Setările sunt locale pentru fiecare jucător.
 
