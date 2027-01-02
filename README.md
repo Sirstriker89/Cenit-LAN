@@ -1,33 +1,28 @@
 # Sands of Dominion
 
-**1.9.1 · Windows x64 · 2–8 commanders online or on LAN · English / Română**
+**1.9.2 · Windows x64 · 2–8 commanders online or on LAN · English / Română**
 
-[Windows installer](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.9.1/SandsOfDominion-Setup.exe) · [Manual ZIP](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.9.1/Sands-of-Dominion-1.9.1-Win64.zip) · [Checksums](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.9.1/SHA256SUMS.txt) · [Public rooms](https://sands-of-dominion-halls.marcu-andrei89.chatgpt.site/)
+[Windows installer](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.9.2/SandsOfDominion-Setup.exe) · [Manual ZIP](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.9.2/Sands-of-Dominion-1.9.2-Win64.zip) · [Checksums](https://github.com/Sirstriker89/Cenit-LAN/releases/download/v1.9.2/SHA256SUMS.txt) · [Public rooms](https://sands-of-dominion-halls.marcu-andrei89.chatgpt.site/)
+
+**Everyone needs v1.9.2.** Close the game and use your existing Setup shortcut. For a first installation, run **SandsOfDominion-Setup.exe** once. Choose a writable games folder. Setup needs 1.9 GiB of free space during a fresh installation. For a manual installation, extract the complete ZIP to a new folder.
 
 ## Play with friends
 
-1. **Check the main menu for v1.9.1 on every PC.** If you installed 1.8.0 or 1.9.0 with Setup, close the game and use your existing shortcut to update. For a first install, run **SandsOfDominion-Setup.exe** once and choose a writable games folder with 2 GiB free.
-2. Open **Online rooms → Host a game**. Select **Invite only**, enter an access code and create the room. Send your friends the 12-character ID and the code privately.
-3. Guests open **Online rooms**, paste the invitation ID with **Ctrl + V**, enter the access code and join. Pick your factions and teams. Guests select **Ready** and the host starts the match.
-4. To play on the same local network, select **Host LAN game** or **Join LAN game**. LAN uses TCP 39240 and UDP 39241. Online play uses an HTTPS relay.
+1. Open **Online rooms → Host a game**. Select **Invite only**, enter an access code and create the room. Share the 12-character ID and code privately.
+2. Guests open **Online rooms**, paste the invitation ID with **Ctrl + V**, enter the access code and join. Pick factions and teams. Guests select **Ready** and the host starts the match.
+3. For a local match use **Host LAN game** or **Join LAN game**. LAN uses TCP 39240 and UDP 39241. Online play uses the HTTPS relay.
+4. To leave as host, open **Esc → Transfer hosting → Invite**. Wait for confirmation before exiting. An unexpected host shutdown ends the match.
 
-A public lobby shows the host nickname, ID, map and available seats in the game and on the web. Invite-only rooms stay off that list.
+## Graphics and harvesters
 
-## New in 1.9.1
+- **Screen resolution** is in Settings. Choose full screen, borderless or windowed, independently of the 3D render scale. Borderless uses the desktop size. Press Enter to keep your choice. Esc or 15 seconds without confirmation restores the previous mode.
+- **Albatross** transports harvesters on long or blocked routes, including across impassable ridges. A vehicle waiting for an aircraft gets priority over time. Short, clear trips stay on the ground. Select the aircraft to see the destination and load. G parks it, X resumes.
+- **F9** opens the optional community DLSS 5 preview. Try Eco at 35% first. After confirmation, F10 toggles a comparison with DLSS Super Resolution. Each player chooses their own graphics options.
 
-- **Rotate before building.** R rotates 90°. Shift + R turns back. Ctrl + mouse wheel also works. A refinery needs a clear ramp. Outside placement, R still repairs.
-- **Hand over a running match.** Before you leave, press Esc → Transfer hosting → Invite. Wait for the other player to accept and for the new host to be confirmed. Both players keep their armies. Closing the host before transfer ends the match.
-- **Recover a connection.** With reconnect enabled, keep the game open for up to 90 seconds. AI defends your base without ordering new purchases while you reconnect.
-- **Face three different AI plans.** Aurelia targets power, Bastion protects artillery and Vesper flanks. Aurelia now earns one credit per second per ten spare power, capped at ten.
+The community effect starts off each session and requires DirectX 12, SDR, compatible GeForce RTX hardware and a separately verified local library. No neural rendering model is included or downloaded. The FP16 compatibility library is unsigned executable code. See **Ghid.html** for details and **NOTICES.txt** for NVIDIA SDK terms. NVIDIA DLSS Super Resolution is a separate option on compatible GPUs. Use TSR on supported AMD or Intel cards.
 
-## Instalare și joc în română
+### Română
 
-Pornește jocul din scurtătura instalatorului. Toți jucătorii trebuie să vadă **v1.9.1**. Limba se schimbă din **Settings → Language / Limbă → Română**. Pentru o partidă privată, gazda alege **Camere online → Pe invitație** și trimite prietenilor ID-ul și codul de acces. Vezi și ghidul ilustrat **Ghid.html**.
+Toți jucătorii au nevoie de 1.9.2. Dacă ai instalat jocul cu Setup, închide-l și deschide-l din scurtătura existentă. Alege **Settings → Language / Limbă → Română**. În **Setări → Rezoluția ecranului**, confirmă cu Enter sau revino cu Esc. **F9** deschide proba comunitară DLSS 5 dacă ai un model local compatibil. Jocul nu îl descarcă. Pentru transport, selectează colectorul și dă clic dreapta pe un filon. Albatrosul preia automat drumurile lungi sau blocate. G îl parchează, X reia zborurile.
 
-Apasă **R** la amplasare pentru a roti clădirea. Dacă găzduiești partida și vrei să pleci, apasă **Esc → Predă găzduirea → Invită**. Așteaptă confirmarea schimbării înainte să ieși.
-
-## Installation details
-
-Start **SandsOfDominion.exe** in the parent folder to keep automatic updates. A manual ZIP runs the extracted version directly. Setup checks a signed manifest and SHA-256 hashes. The Windows executables have no Authenticode signature.
-
-Requires Windows x64, DirectX 12, Shader Model 6 and .NET Framework 4.8. The Visual C++ x64 installer is in Suport. Online QA used up to eight game instances through the live relay on a single PC. Results across different networks can vary.
+Online tests used separate Windows processes on one PC with the public HTTPS relay. Connections between different homes remain unverified. The updater verifies a signed manifest. The Windows executables are unsigned.
